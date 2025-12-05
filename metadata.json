@@ -1,0 +1,7 @@
+{
+  "name": "EldiVox",
+  "description": "A futuristic voice assistant for medication management and scheduling designed for accessibility.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

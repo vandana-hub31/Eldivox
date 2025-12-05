@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EldiVox - Health Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-bg: #0f172a;      /* Slate 900 */
+        --color-surface: #1e293b; /* Slate 800 */
+        --color-border: #334155;  /* Slate 700 */
+        --color-text-main: #f8fafc; /* Slate 50 */
+        --color-text-muted: #94a3b8; /* Slate 400 */
+        --color-primary: #3b82f6;   /* Blue 500 */
+      }
+
+      body.light-mode {
+        --color-bg: #f8fafc;      /* Slate 50 */
+        --color-surface: #ffffff; /* White */
+        --color-border: #e2e8f0;  /* Slate 200 */
+        --color-text-main: #0f172a; /* Slate 900 */
+        --color-text-muted: #64748b; /* Slate 500 */
+      }
+
+      body.high-contrast {
+        --color-bg: #000000;
+        --color-surface: #000000;
+        --color-border: #ffffff;
+        --color-text-main: #ffffff;
+        --color-text-muted: #ffff00;
+        --color-primary: #ffff00;
+      }
+
+      html.large-text {
+        font-size: 125%;
+      }
+
+      body {
+        background-color: var(--color-bg);
+        color: var(--color-text-main);
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      /* Hide scrollbar for clean UI */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--color-surface); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--color-border); 
+        border-radius: 3px;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              background: 'var(--color-bg)',
+              surface: 'var(--color-surface)',
+              border: 'var(--color-border)',
+              'on-surface': 'var(--color-text-main)',
+              muted: 'var(--color-text-muted)',
+              primary: 'var(--color-primary)',
+              secondary: '#64748b', 
+              accent: '#f97316', 
+              success: '#22c55e', 
+              danger: '#ef4444', 
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "recharts": "https://aistudiocdn.com/recharts@^2.12.0",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1",
+    "jspdf": "https://aistudiocdn.com/jspdf@^2.5.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
